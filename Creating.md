@@ -98,4 +98,10 @@ A nice thing about this is that it's always in-sync with the value in ArrowVorte
 
 There's a couple more useful functions, but I won't list them here. Instead you can check out `USEFUL FUNCTIONS.lua`. All functions are documented there.
 
+One more thing, any sprites and stuff you create will be deleted at the end of your chart.
 
+### FOR MORE ADVANCED USERS
+
+If you know how to find vulnerabilites in sandboxing and are willing to try to break it, please do so.
+I've went to great lengths to ensure creators can't mess with files outside of their chart in the .lua file (the Misc object is really powerful, after all) but I don't know if I did a good job.
+Any issues should be reported immediately! Preferably using Discord: `9thCore#5404` because I don't think putting a security risk in Issues where anyone can see it is such a great idea.
