@@ -106,7 +106,7 @@ A nice thing about this is that it's always in-sync with the value in ArrowVorte
 
 There's a couple more useful functions, but I won't list them here. Instead you can check out `USEFUL FUNCTIONS.lua`. All functions are documented there.
 
-One more thing, any sprites and stuff you create will be deleted at the end of your chart.
+One more thing, any sprites and stuff you create will be deleted at the end of your chart. (or at least should be)
 
 ### FOR MORE ADVANCED USERS
 
