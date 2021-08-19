@@ -38,9 +38,29 @@ You're not done yet, though!
 
 You now need to open `main.lua` and change the stuff at the top of the file to their correct values.
 
-You're now done and can play your chart! However, it's a bit boring right now, so let's use lua to spice it up!
+You're now done and can play your chart!
 
 ## main.lua
 
 This is where your lua for the chart will go.
+
+### Note that this file houses the `offset`, `bpm`, `HP` and `scrollSpeed` variables. They are documented inside of the file itself.
+
 This is how you spice your chart up! Move the arrows around, create distractions, anything!
+More information on the lua will come later.
+
+## sprites (folder)
+
+Where do I put my sprites, you ask?
+Why, in the `sprites` folder, of course!
+
+If you wish to use one of your sprites, put it in there (subfolders work too!) and use the `sprites` prefix when setting something to your sprite.
+Omitting the `sprites` prefix allows you to select a base-game (base-mod?) sprite!
+
+## libs (folder)
+
+But what if you have a library that you found online that you want to use? Not to worry, there's a folder for that as well!
+
+Simply put your libraries in here and use the `libs` prefix when `require()`ing one!
+
+Example: `require("libs/myLib")`
