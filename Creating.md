@@ -64,3 +64,38 @@ But what if you have a library that you found online that you want to use? Not t
 Simply put your libraries in here and use the `libs` prefix when `require()`ing one!
 
 Example: `require("libs/myLib")`
+
+## sounds (folder, `DOESN'T WORK YET`)
+
+What if you want to use custom sounds in your game?
+Put them here and do `Audio.PlaySound("sounds/mySound")`, of course!
+
+## shaders (folder, `DOESN'T WORK YET`)
+
+What if you want to use shaders in your mod?
+
+Simply put them here and apply them!
+
+### FOR SOME REASON, SHADERS WORK WITHOUT THE `shaders` PREFIX. I DON'T UNDERSTAND IT EITHER
+
+# LUA!
+
+So you wanna spice up your charts with a bit of coding? Well you've come to the right place!
+
+First off, a small warning.
+
+## DO NOT USE FRAME TIMERS AT ALL COSTS!!!!!
+
+Since this is a rhythm game, movements MUST be synced to the music.
+Frame timers essentially aren't synced because the mod could always lag just a tiny bit (2-3 less fps is enough) so the whole thing goes to shit.
+
+I recommend using the Time object and GetCurrentBeat() to time your stuff.
+
+...wait, you don't know what GetCurrentBeat() is? Well then!
+
+StepTale offers some functions that I thought would be helpful, one of them being GetCurrentBeat() which returns the, well, current beat.
+A nice thing about this is that it's always in-sync with the value in ArrowVortex!
+
+There's a couple more useful functions, but I won't list them here. Instead you can check out `USEFUL FUNCTIONS.lua`. All functions are documented there.
+
+
