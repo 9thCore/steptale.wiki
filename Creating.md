@@ -1,7 +1,5 @@
 Hoo boy, creating a chart. This will take a while.
 
-## You can find the same information in the file `HOW TO MAKE A CHART` found in the StepTale files. (this looks neater tho imo)
-
 # STARTING OFF
 
 First, copy the `TEMPLATE CHART` folder, paste it in `Audio > Charts` and rename it.
