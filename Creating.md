@@ -26,7 +26,7 @@ After that, go to `Chart > New Chart` and click `Create` (The difficulty doesn't
 
 By default the white arrows will jump two beats. To change their snap, press the left and right arrow keys on your keyboard to lower and increase it respectively.
 
-(You can also zoom in if you want to)
+(You can also zoom in if you want to, hold Ctrl and scroll using your mouse)
 
 Now make the chart. You can place arrows by pressing `1-4` and mines by pressing `Shift + 1-4`
 
