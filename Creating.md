@@ -2,7 +2,7 @@ Hoo boy, creating a chart. This will take a while.
 
 # STARTING OFF
 
-First, copy the `TEMPLATE CHART` folder, paste it in `Audio > Charts` and rename it.
+First, copy the `TEMPLATE CHART` folder, paste it in `Audio > Charts` and rename it. (Do note that I plan to change the folder where it's located once CYF 0.6.6 rolls around)
 
 Inside of this folder there are a few stuff I should clarify.
 
