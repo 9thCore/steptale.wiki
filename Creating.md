@@ -92,7 +92,7 @@ So you wanna spice up your charts with a bit of coding? Well you've come to the 
 
 First off, a small warning.
 
-## DO NOT USE FRAME TIMERS AT ALL COSTS!
+Try to avoid frame-based timers.
 
 Since this is a rhythm game, movements MUST be synced to the music.
 
