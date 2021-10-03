@@ -74,6 +74,10 @@ Example: `require("libs/myLib")`
 What if you want to use custom sounds in your game?
 Put them here and do `Audio.PlaySound("sounds/mySound")`, of course!
 
+## voices (folder, `DOESN'T WORK YET`)
+
+If you want to use custom voices use this folder and use `[voice:voices/myVoice]` when setting the voice of a text!
+
 ## shaders (folder, `DOESN'T WORK YET`)
 
 What if you want to use shaders in your mod?
